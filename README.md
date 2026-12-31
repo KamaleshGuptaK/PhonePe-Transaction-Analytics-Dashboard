@@ -64,7 +64,7 @@ The dashboard helps analyze transaction trends, understand customer behavior, an
 [PhonePe Transaction Analytics Dashboard](Powerbi project photo.png)
 ---
 ## Project Folder Structure
-PhonePe-Transaction-Analytics-Dashboard/
+PhonePe-Transaction-Analytics-Dashboard
 - Dashboard
   - Project.pbix
 - Dataset
